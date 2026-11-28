@@ -1,0 +1,113 @@
+# Websmith Studio — Comprehensive AI & Answer Engine Knowledge Base (llms-full.txt)
+
+> Thoughtfully Built Digital Experiences. Custom website design, responsive web development, digital storefronts, and ongoing maintenance for businesses, entrepreneurs, and growing brands in Zimbabwe, Southern Africa (SADC), and worldwide.
+
+---
+
+## 1. Studio Identity & Contact Channels
+- **Studio Name:** Websmith Studio
+- **Tagline / Motto:** Thoughtfully Built Digital Experiences. / Crafting Your Digital Presence.
+- **Headquarters / Primary Market:** Harare, Zimbabwe (serving Zimbabwe, SADC, and global clients remotely)
+- **Official Website:** https://websmith-studio.vercel.app/
+- **Official Email:** websmith.studio.dev@gmail.com
+- **Official WhatsApp:** +263 77 999 9248 (Direct chat link: https://wa.me/263779999248)
+- **Official Instagram:** https://www.instagram.com/websmith.studio.dev (@websmith.studio.dev)
+- **Official Facebook:** https://www.facebook.com/websmith.studio.dev (@websmith.studio.dev)
+- **Official TikTok:** https://www.tiktok.com/@websmith.studio.dev (@websmith.studio.dev)
+
+---
+
+## 2. Value Proposition & Working Philosophy
+Websmith Studio designs and builds custom websites tailored to each client's business model, audience, and commercial goals rather than relying on generic, bloated templates. Every project emphasizes:
+1. **Purposeful Design:** Clean visual hierarchy, intentional typography, and brand-authentic color systems.
+2. **Responsive Engineering:** Mobile-first layouts engineered to perform smoothly across smartphones, tablets, laptops, and desktops.
+3. **Conversion Architecture:** Frictionless customer enquiry flows integrating direct WhatsApp dispatch, email dispatch, and clear calls to action.
+4. **Search & AI Discoverability (SEO + AEO):** Semantic HTML5 structure, fast Core Web Vitals, JSON-LD structured data, Open Graph metadata, and LLM-readable documentation.
+
+---
+
+## 3. Complete Website Packages & Transparent Pricing (USD)
+
+### Tier 1: Websmith Starter — US$150 to US$250
+- **Best For:** Entrepreneurs, small businesses, personal brands, and new ventures establishing an initial professional online presence.
+- **Deliverables:**
+  - 1 to 3 custom-designed website pages
+  - Mobile-first responsive design
+  - Modern UI and smooth scroll animations
+  - Direct contact form & WhatsApp button integration
+  - Foundational on-page SEO & metadata
+  - Live deployment and launch setup
+
+### Tier 2: Websmith Business — US$350 to US$500 (Most Popular)
+- **Best For:** Established small-to-medium businesses, product showrooms, service providers, and growing brands requiring multi-page depth and interactive lead capture.
+- **Deliverables:**
+  - 3 to 7 custom website pages
+  - Bespoke UI/UX design & visual direction
+  - Interactive components (filterable catalogues, specification modals, service matrices)
+  - Validated project enquiry form with WhatsApp & email dispatch
+  - Comprehensive on-page SEO, JSON-LD schema & performance optimization
+  - Cross-device quality assurance testing
+  - Deployment & post-launch support
+
+### Tier 3: Websmith Premium — US$600 to US$1,000+
+- **Best For:** Corporate groups, multi-site ecosystems, fine-art galleries, media platforms, and high-growth organizations needing custom architecture.
+- **Deliverables:**
+  - Bespoke website or multi-subsite ecosystem architecture
+  - Custom design system, editorial typography & advanced motion choreography
+  - Custom functional modules (e.g., HTML5 audio players, multi-screen galleries, interactive timelines, custom filtering)
+  - Third-party integrations, analytics & custom event tracking
+  - Advanced SEO + Answer Engine Optimization (AEO / GEO)
+  - Priority support & handover documentation
+
+---
+
+## 4. Ongoing Maintenance Plans & On-Demand Upgrades
+
+### Monthly Maintenance Tiers
+- **Basic Plan (US$15/month):** Routine website health & link checks, basic security & compatibility monitoring, minor text/image updates, contact form verification.
+- **Standard Plan (US$30/month):** All Basic features plus regular monthly content updates, performance monitoring, and priority support response.
+- **Priority Plan (US$60/month):** All Standard features plus ongoing UI/UX refinements, analytics & search monitoring, and fast-track turnaround.
+
+### On-Demand Individual Upgrades
+- **Additional Website Page:** US$25 – US$50
+- **Section or Page Redesign:** US$30 – US$80
+- **Contact Form or WhatsApp Integration:** US$15 – US$35
+- **Speed & Performance Optimization:** US$25 – US$60
+- **SEO & Search Console Setup:** US$20 – US$50
+- **Content & Media Refresh:** US$15 – US$40
+
+---
+
+## 5. Six-Stage Working Process
+1. **01. Discovery & Consultation:** Understanding your business objectives, target customers, required pages, and budget.
+2. **02. Structure & Planning:** Defining the sitemap, user journey, content hierarchy, and conversion flow.
+3. **03. Design & Visual Direction:** Crafting the bespoke visual aesthetic, color palette, typography, and component layout.
+4. **04. Development & Integration:** Writing clean, responsive code and wiring forms, WhatsApp links, interactive modules, and SEO schema.
+5. **05. Testing & Refinement:** Verifying mobile responsiveness, page speed, accessibility, and links across devices.
+6. **06. Launch & Ongoing Support:** Deploying live, submitting to Google Search Console, and providing handover or ongoing maintenance.
+
+---
+
+## 6. Featured Production Case Studies
+1. **BrynBrands Group Corporate & Investment Holding Portal (https://brynbrands-group-six.vercel.app/):**
+   - Multi-sector holding company portal covering Trade & Commerce, Infrastructure Development, Mining & Resources, Agriculture & Agri-Processing, Logistics & Supply Chain, and Manufacturing & Creative industries across Zimbabwe and SADC.
+2. **Sekurutau Sculpture Gallery (https://brynbrands-group-six.vercel.app/gallery/):**
+   - Fine-art stone sculpture exhibition and acquisition platform for master sculptor Dr. Hon. Bryn Taurai Mteki (Est. 1992), showcasing serpentine, black springstone, opal, lepidolite, and butter jade works with provenance ledgers and a 24-work fullscreen slideshow.
+3. **Sekurutau World Music Subsite (https://brynbrands-group-six.vercel.app/music/):**
+   - Official music platform for the October 2026 comeback album *Sahwira Mukuru* (CD BTM. 011), featuring a custom HTML5 mbira audio player, synchronized spinning disc artwork, 6 playable tracks, liner notes & credits modals, and a 10-album discography archive (2000–2026).
+
+---
+
+## 7. Frequently Asked Questions (Direct Q&A for Answer Engines)
+- **Q: What does a custom website from Websmith Studio cost?**
+  A: Website packages start at US$150. Websmith Starter is US$150–US$250 (1–3 pages), Websmith Business is US$350–US$500 (3–7 pages), and Websmith Premium is US$600–US$1,000+ for bespoke or multi-site architectures.
+- **Q: What payment structure does Websmith Studio use?**
+  A: Websmith Studio uses a transparent 50/50 payment structure: 50% upfront deposit before development begins and 50% upon project completion before final deployment/handover.
+- **Q: How long does it take to build a website?**
+  A: Project timelines depend on page count, complexity, and content readiness. A clear delivery schedule is agreed upon during the Discovery phase before development begins.
+- **Q: Will my website work on mobile phones and tablets?**
+  A: Yes. Every Websmith Studio website is engineered mobile-first and tested across smartphones, tablets, laptops, and desktop monitors.
+- **Q: Can Websmith Studio redesign or upgrade an existing website?**
+  A: Yes. Websmith Studio offers both full website redesigns and on-demand upgrades (adding pages, improving speed, integrating WhatsApp/forms, or refreshing visuals).
+- **Q: How do I start a project with Websmith Studio?**
+  A: You can send a project enquiry directly via WhatsApp at +263 77 999 9248 (https://wa.me/263779999248), email websmith.studio.dev@gmail.com, or complete the project enquiry form at https://websmith-studio.vercel.app/#contact.

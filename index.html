@@ -47,8 +47,10 @@
 
   <link rel="preload" href="css/style.css" as="style" />
   <link rel="stylesheet" href="css/style.css" />
+  <link rel="alternate" type="text/markdown" href="/llms.txt" title="Websmith Studio AI / LLM Knowledge Summary" />
+  <link rel="alternate" type="text/markdown" href="/llms-full.txt" title="Websmith Studio Complete AI Knowledge Base" />
 
-  <!-- JSON-LD Structured Data (SEO: ProfessionalService + FAQPage) -->
+  <!-- JSON-LD Structured Data (SEO & AEO: WebSite + ProfessionalService + ItemList + 11-Question FAQPage + Speakable) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -58,21 +60,31 @@
         "@id": "https://websmith-studio.vercel.app/#website",
         "url": "https://websmith-studio.vercel.app/",
         "name": "Websmith Studio",
-        "description": "Custom website design, responsive web development, digital storefronts and maintenance.",
-        "inLanguage": "en"
+        "description": "Custom website design, responsive web development, digital storefronts and maintenance in Zimbabwe and worldwide.",
+        "inLanguage": "en",
+        "publisher": {
+          "@id": "https://websmith-studio.vercel.app/#organization"
+        },
+        "speakable": {
+          "@type": "SpeakableSpecification",
+          "cssSelector": [".hero__headline", ".hero__sub", ".about__lead", ".faq__item"]
+        }
       },
       {
         "@type": "ProfessionalService",
         "@id": "https://websmith-studio.vercel.app/#organization",
         "name": "Websmith Studio",
+        "alternateName": "Websmith Studio Digital Architecture",
         "slogan": "Thoughtfully Built Digital Experiences.",
-        "description": "Websmith Studio designs and builds bespoke, responsive websites for businesses, entrepreneurs and growing brands.",
+        "description": "Websmith Studio designs and builds bespoke, responsive websites, digital storefronts, and ongoing maintenance solutions for businesses, entrepreneurs and growing brands.",
         "url": "https://websmith-studio.vercel.app/",
         "logo": "https://websmith-studio.vercel.app/assets/websmith-logo-brass-on-black.png",
         "image": "https://websmith-studio.vercel.app/assets/websmith-logo-brass-on-black.png",
         "email": "websmith.studio.dev@gmail.com",
         "telephone": "+263779999248",
         "priceRange": "US$150 - US$1,000+",
+        "currenciesAccepted": "USD",
+        "paymentAccepted": "Bank Transfer, Mobile Money, Cash, International Transfer (50% upfront, 50% on completion)",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Harare",
@@ -83,6 +95,25 @@
           { "@type": "Place", "name": "Southern Africa (SADC)" },
           { "@type": "Place", "name": "Worldwide" }
         ],
+        "knowsAbout": [
+          "Custom Website Design",
+          "Responsive Web Development",
+          "Digital Storefronts and Product Catalogues",
+          "UI/UX Design Systems",
+          "Search Engine Optimization (SEO)",
+          "Answer Engine Optimization (AEO)",
+          "Website Maintenance and Performance Optimization",
+          "WhatsApp Business Lead Capture Integration"
+        ],
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+263779999248",
+            "email": "websmith.studio.dev@gmail.com",
+            "contactType": "sales and customer support",
+            "availableLanguage": ["en"]
+          }
+        ],
         "sameAs": [
           "https://www.instagram.com/websmith.studio.dev",
           "https://www.facebook.com/websmith.studio.dev",
@@ -91,11 +122,11 @@
         ],
         "hasOfferCatalog": {
           "@type": "OfferCatalog",
-          "name": "Website Design & Development Packages",
+          "name": "Website Design, Development & Maintenance Packages",
           "itemListElement": [
             {
               "@type": "Offer",
-              "name": "Websmith Starter",
+              "name": "Websmith Starter Package",
               "description": "1-3 website pages, responsive design, modern UI, basic animations, contact & WhatsApp integration, basic SEO, deployment.",
               "priceSpecification": {
                 "@type": "PriceSpecification",
@@ -106,7 +137,7 @@
             },
             {
               "@type": "Offer",
-              "name": "Websmith Business",
+              "name": "Websmith Business Package",
               "description": "3-7 website pages, bespoke UI/UX, responsive development, interactive components, contact forms, WhatsApp integration, SEO & performance optimisation, QA, deployment & post-launch support.",
               "priceSpecification": {
                 "@type": "PriceSpecification",
@@ -117,17 +148,57 @@
             },
             {
               "@type": "Offer",
-              "name": "Websmith Premium",
-              "description": "Bespoke website architecture, advanced UI/UX, custom design systems, custom functionality, third-party integrations, advanced SEO, comprehensive testing, deployment & priority support.",
+              "name": "Websmith Premium Package",
+              "description": "Bespoke website or multi-site architecture, advanced UI/UX, custom design systems, custom functionality, third-party integrations, advanced SEO & AEO, comprehensive testing, deployment & priority support.",
               "priceSpecification": {
                 "@type": "PriceSpecification",
                 "priceCurrency": "USD",
                 "minPrice": "600",
                 "maxPrice": "1000"
               }
+            },
+            {
+              "@type": "Offer",
+              "name": "Website Maintenance Plans (Basic, Standard, Priority)",
+              "description": "Ongoing monthly website health checks, security checks, content updates, and performance support.",
+              "priceSpecification": {
+                "@type": "PriceSpecification",
+                "priceCurrency": "USD",
+                "minPrice": "15",
+                "maxPrice": "60",
+                "unitText": "MONTH"
+              }
             }
           ]
         }
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://websmith-studio.vercel.app/#portfolio",
+        "name": "Websmith Studio Featured Portfolio Case Studies",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "BrynBrands Group — Pan-African Corporate & Investment Portal",
+            "url": "https://brynbrands-group-six.vercel.app/",
+            "description": "Flagship multi-sector holding portal spanning 6 strategic solution pillars, 2014-2026 leadership timeline, and corporate governance suite."
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Sekurutau Sculpture Gallery — Fine Art Stone Sculpture Exhibition & Acquisition",
+            "url": "https://brynbrands-group-six.vercel.app/gallery/",
+            "description": "Museum-grade digital gallery for master sculptor Dr. Hon. Bryn Taurai Mteki (Est. 1992) with live availability filtering, provenance ledgers, and 24-work slideshow."
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sekurutau World Music — Interactive Audio Deck & 10-Album Archive",
+            "url": "https://brynbrands-group-six.vercel.app/music/",
+            "description": "Dedicated music streaming and discography platform for the 2026 comeback album Sahwira Mukuru (CD BTM. 011) with custom HTML5 mbira audio player."
+          }
+        ]
       },
       {
         "@type": "FAQPage",
@@ -138,7 +209,7 @@
             "name": "What does a website cost?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Our projects currently begin at approximately US$150, with pricing depending on the website's scope, features and requirements."
+              "text": "Our projects begin at approximately US$150. Websmith Starter is US$150–US$250 (1–3 pages), Websmith Business is US$350–US$500 (3–7 pages), and Websmith Premium is US$600–US$1,000+ for bespoke or multi-site architectures."
             }
           },
           {
@@ -146,7 +217,55 @@
             "name": "How long does a website take?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Project timelines depend on the scope, complexity and availability of the required content. A timeline is agreed before development begins."
+              "text": "Project timelines depend on the scope, complexity and availability of the required content. A clear delivery timeline is agreed before development begins."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What do I need before starting?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Any existing brand assets (such as your logo), information about your business or services, images or content you would like to include, and a general idea of what you want your website to achieve."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if I do not have all my content ready?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We can guide you on what content is needed and help structure the website around your available information while additional content is prepared."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Will my website work on mobile phones?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Every website we develop is designed mobile-first to be responsive across mobile phones, tablets, laptops and desktop screens."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can you redesign or upgrade my existing website?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. We offer both full website redesigns and individual on-demand upgrades for existing websites starting from US$15–US$80 depending on the upgrade."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you offer website maintenance after launch?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. We offer monthly maintenance plans (Basic at US$15/month, Standard at US$30/month, and Priority at US$60/month) as well as on-demand update services."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are domain names and hosting included?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Deployment assistance is included in our packages. Where paid domain registration or third-party hosting is required, we guide you through selecting and connecting the most suitable option."
             }
           },
           {
@@ -154,7 +273,23 @@
             "name": "What payment structure do you use?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Our standard payment structure is 50% upfront and 50% before final handover."
+              "text": "Our standard payment structure is 50% upfront deposit before development begins and 50% upon completion before final handover."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can my website be expanded later as my business grows?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Our websites are cleanly structured so that additional pages, features or upgrades can be added as your business grows."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I start a project with Websmith Studio?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can contact Websmith Studio directly via WhatsApp at +263 77 999 9248 (https://wa.me/263779999248), email websmith.studio.dev@gmail.com, or complete the project enquiry form on our website."
             }
           }
         ]
