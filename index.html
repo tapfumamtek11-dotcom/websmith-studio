@@ -13,8 +13,19 @@
   <meta name="author" content="Websmith Studio" />
   <meta name="google-site-verification" content="koX5n_0xIP6MkTAuPDCTFJdw-luRpqIguhWeHpIsD1o" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
+  <!-- Geographic & Local Search (GEO) Meta Tags -->
+  <meta name="geo.region" content="ZW-HA" />
+  <meta name="geo.placename" content="Harare, Zimbabwe" />
+  <meta name="geo.position" content="-17.8292;31.0522" />
+  <meta name="ICBM" content="-17.8292, 31.0522" />
+  <meta name="distribution" content="global" />
+  <meta name="rating" content="general" />
+
   <link rel="canonical" href="https://websmith-studio.vercel.app/" />
   <link rel="alternate" hreflang="en" href="https://websmith-studio.vercel.app/" />
+  <link rel="alternate" hreflang="en-ZW" href="https://websmith-studio.vercel.app/" />
+  <link rel="alternate" hreflang="en-ZA" href="https://websmith-studio.vercel.app/" />
   <link rel="alternate" hreflang="x-default" href="https://websmith-studio.vercel.app/" />
 
   <!-- Open Graph Metadata -->
@@ -88,12 +99,50 @@
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Harare",
+          "addressRegion": "Harare Province",
           "addressCountry": "ZW"
         },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -17.8292,
+          "longitude": 31.0522
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+            "opens": "08:00",
+            "closes": "18:00"
+          }
+        ],
         "areaServed": [
+          { "@type": "City", "name": "Harare" },
+          { "@type": "City", "name": "Bulawayo" },
           { "@type": "Country", "name": "Zimbabwe" },
           { "@type": "Place", "name": "Southern Africa (SADC)" },
           { "@type": "Place", "name": "Worldwide" }
+        ],
+        "additionalProperty": [
+          {
+            "@type": "PropertyValue",
+            "name": "Starting Package Price",
+            "value": "US$150"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "Payment Terms",
+            "value": "50% upfront deposit, 50% upon completion before final handover"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "Monthly Maintenance Starting Price",
+            "value": "US$15/month"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "Official WhatsApp Hotline",
+            "value": "+263 77 999 9248"
+          }
         ],
         "knowsAbout": [
           "Custom Website Design",
